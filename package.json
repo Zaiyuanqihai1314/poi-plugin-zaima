@@ -1,0 +1,37 @@
+{
+  "name": "poi-plugin-zaima",
+  "version": "1.0.0",
+  "description": "在吗? — 自动拉取 Wiki 常规图与活动图掉落，标出未持有舰娘并生成推荐打捞地图",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "src",
+    "i18n",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/test-all.js"
+  },
+  "keywords": [
+    "poi-plugin",
+    "kancolle",
+    "drop",
+    "wiki",
+    "farming"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Zaiyuanqihai1314/poi-plugin-zaima.git"
+  },
+  "homepage": "https://github.com/Zaiyuanqihai1314/poi-plugin-zaima#readme",
+  "bugs": {
+    "url": "https://github.com/Zaiyuanqihai1314/poi-plugin-zaima/issues"
+  },
+  "poiPlugin": {
+    "title": "在吗?",
+    "description": "自动拉取 Wiki 常规/活动掉落，标注未持有舰娘并生成推荐打捞地图",
+    "icon": "fa/compass",
+    "priority": 55
+  }
+}
