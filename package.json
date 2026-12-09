@@ -1,7 +1,7 @@
 {
   "name": "poi-plugin-zaima",
-  "version": "1.0.0",
-  "description": "在吗? — 自动拉取 Wiki 常规图与活动图掉落，标出未持有舰娘并生成推荐打捞地图",
+  "version": "1.1.0",
+  "description": "在吗? — 独立可置顶窗口，自动拉取 Wiki 与 poi 掉落统计，支持点击舰娘反查掉落地图与一键直达 poi 统计",
   "main": "index.js",
   "files": [
     "index.js",
@@ -29,8 +29,9 @@
     "url": "https://github.com/Zaiyuanqihai1314/poi-plugin-zaima/issues"
   },
   "poiPlugin": {
+    "id": "poi-plugin-zaima",
     "title": "在吗?",
-    "description": "自动拉取 Wiki 常规/活动掉落，标注未持有舰娘并生成推荐打捞地图",
+    "description": "独立可置顶窗口，自动拉取 Wiki 与 poi 掉落统计，支持点击舰娘查掉落地图、一键直达与手动同步 poi 统计",
     "icon": "fa/compass",
     "priority": 55
   }
